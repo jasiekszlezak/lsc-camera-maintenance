@@ -1,0 +1,13 @@
+# Copy to NETWORK.conf on the SD card. Edit only this file, not scripts.
+# FTP auto: use the current primary IPv4 address (DHCP or static).
+INTERFACE=wlan0
+FTP_BIND=auto
+# Optional secondary address. Leave both blank unless needed.
+# Set actual interface MAC and a free address excluded/reserved in DHCP.
+# Prefix and gateway are read from the existing interface/route.
+CAMERA_MAC=
+SERVICE_IP=
+# Example only: CAMERA_MAC=02:00:00:00:00:01
+# Example only: SERVICE_IP=192.168.50.250
+# FTP_BIND=service uses the configured secondary IP if already assigned.
+# Or FTP_BIND=192.168.50.111 uses an explicitly assigned local IPv4.

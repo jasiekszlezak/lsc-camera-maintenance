@@ -1,0 +1,3 @@
+#!/bin/sh
+# Early boot hook executed by the stock firmware when _ht_ap_mode.conf exists.
+exec /bin/sh /mnt/hack.sh
